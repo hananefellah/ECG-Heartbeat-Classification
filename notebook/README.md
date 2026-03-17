@@ -132,9 +132,9 @@ Conv1D layers treat each heartbeat as a 1D signal with 187 time steps. The slidi
 
 ```
 ECG_Heartbeat_Classification/
-├── ECG_Heartbeat_Classification.ipynb         # Main notebook (fully executed)
-├── README.md
-├── mit-bih-arrhythmia-database-1.0.0/         # MIT-BIH raw database (used for CSV extraction)
+└── notebook/
+    ├── ECG_Heartbeat_Classification.ipynb
+    └── README.md
 ```
 
 > The model is trained on `mitbih_train.csv` and `mitbih_test.csv` extracted from the
