@@ -142,6 +142,13 @@ ECG_Heartbeat_Classification/
 
 ```
 
+## 📂 Dataset
+
+This project uses the following ECG datasets:
+
+1. **MIT-BIH Arrhythmia Database (v1.0.0)** – [Download here](https://www.physionet.org/content/mitdb/1.0.0/)  
+2. **PTB Diagnostic ECG Database (v1.0.0)** – [Download here](https://www.physionet.org/content/ptbdb/1.0.0/)
+
 > Dataset source: [MIT-BIH Arrhythmia Dataset on Kaggle](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)
 
 ---
