@@ -154,11 +154,10 @@ This project uses the following ECG datasets:
 ---
 
 ## ⚙️ How to Run
-
 ```bash
 # 1. Clone
-git clone https://github.com/hananefellah/ECG_Heartbeat_Classification
-cd ECG_Heartbeat_Classification
+git clone https://github.com/hananefellah/ECG-Heartbeat-Classification
+cd ECG-Heartbeat-Classification
 
 # 2. Install dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
@@ -168,6 +167,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
 
 # 4. Run
 jupyter notebook ECG_Heartbeat_Classification.ipynb
+```
 ```
 
 ---
