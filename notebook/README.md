@@ -11,11 +11,11 @@
 
 ## 📌 Problem Statement
 
-Cardiac arrhythmias — irregular heart rhythms — affect millions of people worldwide and can be life-threatening if not detected early. The electrocardiogram (ECG) is the primary tool for arrhythmia detection, but manual interpretation by cardiologists is time-consuming and subject to human error.
+Cardiac arrhythmias - irregular heart rhythms - affect millions of people worldwide and can be life-threatening if not detected early. The electrocardiogram (ECG) is the primary tool for arrhythmia detection, but manual interpretation by cardiologists is time-consuming and subject to human error.
 
 This project builds a **deep 1D Convolutional Neural Network that automatically classifies ECG heartbeats** into 5 clinical categories, enabling rapid and scalable arrhythmia screening.
 
-> **Dataset:** MIT-BIH Arrhythmia Dataset : 87,554 training samples, 187 time steps per heartbeat  
+> **Dataset:** MIT-BIH Arrhythmia Dataset - 87,554 training samples, 187 time steps per heartbeat  
 > **Domain:** Healthcare AI / Clinical Decision Support  
 > **Task:** 5-class ECG heartbeat classification  
 > **Clinical priority:** Recall for arrhythmia classes - missing a dangerous beat is far worse than a false alarm
@@ -78,15 +78,15 @@ Dense(5, softmax) — output
 
 ## ⚖️ Handling Class Imbalance
 
-The dataset is severely imbalanced — Normal beats represent 82.8% of all samples while Fusion beats are only 0.7%:
+The dataset is severely imbalanced - Normal beats represent 82.8% of all samples while Fusion beats are only 0.7%:
 
 | Class | % of Data | Class Weight |
 |-------|:---:|:---:|
-| 0 — Normal (N) | 82.8% | 0.242 - downweighted |
-| 1 — Supraventricular (S) | 2.5% | 7.879 - upweighted ~8x |
-| 2 — Ventricular (V) | 6.6% | 3.026 - upweighted ~3x |
-| 3 — Fusion (F) | 0.7% | 27.307 - upweighted ~27x |
-| 4 — Unknown (Q) | 7.3% | 2.723 - upweighted ~3x |
+| 0 — Normal (N) | 82.8% | 0.242 — downweighted |
+| 1 — Supraventricular (S) | 2.5% | 7.879 — upweighted ~8x |
+| 2 — Ventricular (V) | 6.6% | 3.026 — upweighted ~3x |
+| 3 — Fusion (F) | 0.7% | 27.307 — upweighted ~27x |
+| 4 — Unknown (Q) | 7.3% | 2.723 — upweighted ~3x |
 
 Class weights are passed to `model.fit()` so that the loss function penalizes mistakes on rare arrhythmia classes much more heavily than mistakes on Normal beats.
 
@@ -121,7 +121,7 @@ Conv1D layers treat each heartbeat as a 1D signal with 187 time steps. The slidi
 
 ## 💊 Clinical Significance
 
-- **Ventricular ectopic beats (V)** : which can trigger life-threatening ventricular fibrillation - are detected with 95% recall
+- **Ventricular ectopic beats (V)** : which can trigger life-threatening ventricular fibrillation — are detected with 95% recall
 - The model processes one heartbeat in milliseconds, enabling **real-time arrhythmia screening**
 - **Normal beats have 100% precision** : every patient predicted as healthy truly is healthy
 - Patient-level explanations via Grad-CAM can show cardiologists which signal regions triggered the flag
@@ -137,23 +137,23 @@ ECG_Heartbeat_Classification/
     └── README.md
 ```
 
-> The model is trained on `mitbih_train.csv` and `mitbih_test.csv` extracted from the
-> MIT-BIH database.
+> The model is trained on `mitbih_train.csv` and `mitbih_test.csv` extracted from the MIT-BIH database.
 
-```
+---
 
 ## 📂 Dataset
 
 This project uses the following ECG datasets:
 
-1. **MIT-BIH Arrhythmia Database (v1.0.0)** – [Download here](https://www.physionet.org/content/mitdb/1.0.0/)  
-2. **PTB Diagnostic ECG Database (v1.0.0)** – [Download here](https://www.physionet.org/content/ptbdb/1.0.0/)
+1. **MIT-BIH Arrhythmia Database (v1.0.0)** — [Download here](https://www.physionet.org/content/mitdb/1.0.0/)
+2. **PTB Diagnostic ECG Database (v1.0.0)** — [Download here](https://www.physionet.org/content/ptbdb/1.0.0/)
 
 > Dataset source: [MIT-BIH Arrhythmia Dataset on Kaggle](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)
 
 ---
 
 ## ⚙️ How to Run
+
 ```bash
 # 1. Clone
 git clone https://github.com/hananefellah/ECG-Heartbeat-Classification
@@ -167,7 +167,6 @@ pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
 
 # 4. Run
 jupyter notebook ECG_Heartbeat_Classification.ipynb
-```
 ```
 
 ---
